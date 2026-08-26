@@ -50,10 +50,10 @@ emitter.on("summary", () => {
 });
 
 // Emit some events
-emitter.emit("user-login", "Thapa");
-emitter.emit("user-purchase", "Thapa", "Laptop");
-// emitter.emit("profile-update", "Thapa", "email");
-// emitter.emit("user-logout", "Thapa");
+emitter.emit("user-login", "Vijay");
+emitter.emit("user-purchase", "Vijay", "Laptop");
+// emitter.emit("profile-update", "Vijay", "email");
+// emitter.emit("user-logout", "Vijay");
 
 // Show the summary
 emitter.emit("summary");
